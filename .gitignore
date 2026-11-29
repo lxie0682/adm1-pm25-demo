@@ -7,3 +7,17 @@
 /demo/*
 !/demo/aggregation.py
 !/demo/california_pm25_2024.ipynb
+
+# SQL analysis: notebook and .sql query files only
+!/sql/
+/sql/*
+!/sql/*.sql
+!/sql/sql_analysis.ipynb
+
+# figures for the README
+!/figures/
+
+# local data, not shared
+*.duckdb
+*.parquet
+data/
