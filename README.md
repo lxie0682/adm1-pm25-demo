@@ -1,5 +1,9 @@
 # From gridded PM2.5 to regional exposure
 
+## SQL practise (ongoing)
+[SQL analysis](sql/sql_analysis.ipynb)
+
+## Sample Map
 [![Global seasonal PM2.5](figures/seasonal_pm25_2015_2024.png)](figures/seasonal_pm25_2015_2024.png)
 
 **Global seasonal variation in fine-particle pollution.** 
